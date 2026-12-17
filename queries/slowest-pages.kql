@@ -1,0 +1,4 @@
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| summarize p95_ms = percentile(TimeTaken, 95), hits = count() by CsUriStem
+| top 10 by p95_ms desc

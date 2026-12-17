@@ -1,0 +1,4 @@
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| summarize requests = count(), errors = countif(ScStatus >= 400) by bin(TimeGenerated, 15m)
+| render timechart
