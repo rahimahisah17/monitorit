@@ -1,6 +1,6 @@
 # MonitorIt: Production Monitoring for an Azure Web App
 
-**Author:** Rahimah Sulayman · [GitHub](https://github.com/rahimahisah17) · [dev.to](https://dev.to/rahimah_dev)
+**Author:** Rahimah Sulayman · [GitHub](https://github.com/rahimahisah17) · [dev.to](https://dev.to/rahimah_dev/monitoring-an-azure-web-app-end-to-end-log-analytics-kql-golden-signal-dashboards-and-a-startup-5hii)
 
 A live Node.js web app on Azure App Service, instrumented end to end with **Azure Monitor** and **Log Analytics**: platform logs and metrics are collected into a workspace, analysed with **KQL**, visualised on a shared **Azure dashboard** built around the four golden signals, and guarded by a **metric alert** on server errors. The monitoring layer is fully scripted, so anyone can rebuild it with a single command.
 
